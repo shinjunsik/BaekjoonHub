@@ -1,6 +1,6 @@
-# 백준 문제 풀이 기록
+# 알고리즘 문제 풀이 기록
 
-[백준(Baekjoon Online Judge)](https://www.acmicpc.net/)에서 맞힌 문제의 풀이 코드를 모아두는 레포지토리입니다.
+[백준(Baekjoon Online Judge)](https://www.acmicpc.net/)과 [프로그래머스](https://school.programmers.co.kr/learn/challenges)에서 맞힌 문제의 풀이 코드를 모아두는 레포지토리입니다.
 문제를 맞히면 [BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub) 크롬 확장이 코드와 문제 요약을 자동으로 커밋합니다.
 
 - 백준: [jun03031](https://www.acmicpc.net/user/jun03031)
@@ -24,9 +24,15 @@
         ├── README.md     # 문제 설명, 분류, 성능 요약, 제출 일자
         ├── {문제 이름}.java
         └── NOTE.md       # 직접 정리한 풀이 노트 (선택)
+
+프로그래머스/
+├── 0/
+├── 1/
+└── 2/
+    └── {문제 번호}. {문제 이름}/
 ```
 
-난이도(티어)별로 폴더가 나뉘고, 문제마다 폴더가 하나씩 생깁니다.
+백준은 티어(Bronze·Silver·Gold), 프로그래머스는 레벨(0·1·2…)별로 폴더가 나뉘고, 문제마다 폴더가 하나씩 생깁니다.
 각 문제의 `README.md`에는 문제 링크, 알고리즘 분류, 메모리·시간, 제출 일자가 자동으로 정리됩니다.
 
 ## 풀이 노트
