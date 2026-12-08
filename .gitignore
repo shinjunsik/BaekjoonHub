@@ -1,0 +1,15 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# 빌드 결과물
+*.class
+target/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
