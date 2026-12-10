@@ -1,0 +1,6 @@
+-- 코드를 작성해주세요
+select YEAR(e.DIFFERENTIATION_DATE) as YEAR,
+    (select MAX(c.SIZE_OF_COLONY) from ECOLI_DATA c where YEAR(c.DIFFERENTIATION_DATE)=YEAR(e.DIFFERENTIATION_DATE))-e.SIZE_OF_COLONY as YEAR_DEV,
+    e.ID 
+from ECOLI_DATA e 
+order by  YEAR asc, YEAR_DEV asc;
